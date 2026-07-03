@@ -97,21 +97,7 @@ As an Electronics & Telecommunication Engineering student, my goal is to design 
 I am continuously expanding my knowledge in Embedded Systems, IoT, AI, VLSI, and Electronics Product Development while building practical, industry-oriented projects. I am actively seeking internship and collaboration opportunities where I can apply my technical skills, learn from experienced professionals, and contribute to cutting-edge engineering solutions.
 
 ## Connect With Me
+-  Nagpur, Maharashtra, India
+-  Email: **mandaringole77@gmail.com**
+-  LinkedIn: **https://www.linkedin.com/in/mandar-ingole-ab39b62b7?utm_source=share_via&utm_content=profile&utm_medium=member_android**
 
-<p align="left">
-<a href="https://github.com/YOUR_USERNAME" target="_blank">
-<img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white"/>
-</a>
-
-<a href="https://www.linkedin.com/in/YOUR_LINKEDIN_USERNAME" target="_blank">
-<img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white"/>
-</a>
-
-<a href="mailto:mandaringole77@gmail.com">
-<img src="https://img.shields.io/badge/Email-EA4335?style=for-the-badge&logo=gmail&logoColor=white"/>
-</a>
-
-<a href="https://YOUR_PORTFOLIO_WEBSITE" target="_blank">
-<img src="https://img.shields.io/badge/Portfolio-000000?style=for-the-badge&logo=google-chrome&logoColor=white"/>
-</a>
-</p>
